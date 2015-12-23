@@ -10,7 +10,6 @@ devtools::install_github('ricardoochoa/ageb2010')
 ```
 Once that the package is installed, just call it. Please note that in the following examples we will use **ggplot2** as well. 
 ```r
-# libraries
 library(ggplot2)
 data(ageb2010)
 ```
