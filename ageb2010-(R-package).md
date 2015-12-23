@@ -21,8 +21,8 @@ The **ageb2010** package contains two main tables: one with tabular data and one
 ```r
 df <- merge(subset(ageb_spatial, CVE_ZOM == "13"), 
             ageb_tabular[,c("CVE_ENT", "CVE_MUN", "NOM_ZOM", "CVE_ZOM", 
-                            "NOM_ENT", "NOM_MUN", "CVE_LOC", "NOM_LOC", 
-                            "CVE_AGEB", "POBTOT", "TVIVHAB", "area")])
+                            "NOM_ENT", "NOM_MUN", "CVE_LOC", "CVE_AGEB", 
+                            "POBTOT", "TVIVHAB", "area")])
 ```
 ### plot
 Finally, we can plot the data with **ggplot2**. Please remember to order the data after subsetting the data.frame. 
