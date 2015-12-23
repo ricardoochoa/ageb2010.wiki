@@ -1,6 +1,6 @@
-This Wiki includes selected examples for the **ageb2010 package**. In the first one we will plot **gross population density** in Mexico City (formally known as the Metropolitan Area of the Valley of Mexico), and in the next ones we will plot the Metropolitan Area of Mérida (Yucatán) with political boundaries and population density for two age groups.
+This Wiki includes selected examples for the **ageb2010 package**. In the first one we will plot occupied dwelling density in Mexico City (formally known as the Metropolitan Area of the Valley of Mexico), and in the next ones we will plot the Metropolitan Area of Mérida (Yucatán) with political boundaries and population density for two age groups.
  
-## Population density in Mexico City
+## Occupied dwelling density in Mexico City
 ### Installation and loading
 Install the package with devtools.
 ```r
@@ -17,21 +17,20 @@ The **ageb2010** package contains two main tables: one with tabular data and one
 
 ```r
 df <- merge(subset(ageb_spatial, CVE_ZOM == "13"), 
-            ageb_tabular[,c("CVE_ENT", "CVE_MUN", "NOM_ZOM", "CVE_ZOM", 
-                            "NOM_ENT", "NOM_MUN", "CVE_LOC", "CVE_AGEB", 
-                            "POBTOT", "TVIVHAB", "area")])
+            ageb_tabular[,c("CVE_ZOM", "CVE_ENT", "CVE_MUN", "CVE_LOC", "CVE_AGEB", 
+                            "TVIVHAB", "area")])
 ```
 ### plot
 Finally, we can plot the data with **ggplot2**. Please remember to order the data after subsetting the data.frame. 
 
 ```r
 ggplot(data=df[order(df$order),]) + # order the data
-  geom_polygon(aes(long, lat, group=group, fill = POBTOT/area))+
+  geom_polygon(aes(long, lat, group=group, fill = TVIVHAB/area))+
   ylab('') + xlab('') + theme_bw() + coord_equal() +
-  scale_fill_continuous(name="persons/ha")
+  scale_fill_continuous(name="occupied\ndwellings\nper ha")
 ```
 
-Have a look to the results:
+Have a look to the results. And please notice that with less than this map was created with less than 10 code lines. 
 [[https://github.com/ricardoochoa/ageb2010/blob/master/img/example01.png|alt=example01]]
 
 ## Metropolitan Area of Mérida: political boundaries
