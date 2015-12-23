@@ -29,8 +29,7 @@ Finally, we can plot the data with **ggplot2**. Please remember to order the dat
 ```r
 ggplot(data=df[order(df$order),]) + # order the data
   geom_polygon(aes(long, lat, group=group, fill = POBTOT/area))+
-  ylab('') + xlab('')+
-  theme_bw() + coord_equal() +
+  ylab('') + xlab('') + theme_bw() + coord_equal() +
   scale_fill_continuous(name="persons/ha")
 ```
 
@@ -56,8 +55,7 @@ Now we can plot the data with **ggplot2**. Please remember to order the data aft
 ```r
   ggplot(data=df[order(df$order),]) + # order the data
     geom_polygon(aes(long, lat, group=group, fill = NOM_MUN))+
-    ylab('') + xlab('')+
-    theme_bw() + coord_equal() +
+    ylab('') + xlab('') + theme_bw() + coord_equal() +
     scale_fill_discrete(name="Municipio")
 ```
 
@@ -72,26 +70,20 @@ Have a look to the code:
 # total population
   ggplot(data=df[order(df$order),]) + # order the data
   geom_polygon(aes(long, lat, group=group, fill = (POBTOT)/area))+
-  ylab('') + xlab('')+
-  theme_bw() + coord_equal()+
-  scale_fill_continuous(name="habitants\nper ha")+
-  ggtitle("population density (all age groups)")
+  ylab('') + xlab('') + theme_bw() + coord_equal()+
+  scale_fill_continuous(name="habitants\nper ha")
 
 # infant population
   ggplot(data=df[order(df$order),]) + # order the data
   geom_polygon(aes(long, lat, group=group, fill = POB65_MAS/area))+
-  ylab('') + xlab('')+
-  theme_bw() + coord_equal()+
-  scale_fill_continuous(name="habitants\nper ha")+
-  ggtitle("senior population density (more than 64 y.o.)")
+  ylab('') + xlab('') + theme_bw() + coord_equal()+
+  scale_fill_continuous(name="habitants\nper ha")
 
 # senior population
   ggplot(data=df[order(df$order),]) +
   geom_polygon(aes(long, lat, group=group, fill = (POBTOT-P_12YMAS)/area))+
-  ylab('') + xlab('')+
-  theme_bw() + coord_equal()+
-  scale_fill_continuous(name="habitants\nper ha")+
-  ggtitle("infant population density (less than 12 y.o.)")
+  ylab('') + xlab('') + theme_bw() + coord_equal()+
+  scale_fill_continuous(name="habitants\nper ha")
 ```
 
 Have a look to the results:
