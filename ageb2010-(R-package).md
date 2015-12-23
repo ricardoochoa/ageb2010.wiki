@@ -30,7 +30,7 @@ ggplot(data=df[order(df$order),]) + # order the data
   scale_fill_continuous(name="occupied\ndwellings\nper ha")
 ```
 
-Have a look to the results. And please notice that with less than this map was created with less than 10 code lines. 
+Have a look to the results. Please notice that this map was created with less than 10 code lines.
 [[https://github.com/ricardoochoa/ageb2010/blob/master/img/example01.png|alt=example01]]
 
 ## Metropolitan Area of Mérida: political boundaries
