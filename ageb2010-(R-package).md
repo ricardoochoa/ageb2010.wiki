@@ -1,6 +1,4 @@
-As described by INEGI, an Urban Basic Geostatistical Area (AGEB) is the territorial extent which constitutes the basic unit of the National Geostatistical Framework. AGEBs are a set of blocks (generally ranging from 1 to 50), which are bounded by streets, avenues, walkways or any other feature of easy identification in the field. They are always located within urban localities and their land use is commonly residential, industrial, services or commercial. This package contains census data (2010) for all AGEBs in Mexico in two different formats: tabular and spatial. The former was prepared to be easily plotted with ggplot2. 
-
-This Wiki includes a couple of examples for the **ageb2010 package**. In the first one we will plot **gross population density** in Mexico City (formally known as the Metropolitan Area of the Valley of Mexico), and in the second one we will plot the Metropolitan Area of Mérida, Yucatán and its municipalities. 
+This Wiki includes selected examples for the **ageb2010 package**. In the first one we will plot **gross population density** in Mexico City (formally known as the Metropolitan Area of the Valley of Mexico), and in the next ones we will plot the Metropolitan Area of Mérida (Yucatán) with political boundaries and population density for two age groups.
  
 ## Population density in Mexico City
 ### Installation and loading
