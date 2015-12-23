@@ -7,13 +7,12 @@ This Wiki includes a couple of examples for the **ageb2010 package**. In the fir
 Install the package with devtools.
 ```r
 devtools::install_github('ricardoochoa/ageb2010')
-data(ageb2010)
 ```
-Once that the package is installed, just call it. 
+Once that the package is installed, just call it. Please note that in the following examples we will use **ggplot2** as well. 
 ```r
 # libraries
 library(ggplot2)
-library(ageb2010)
+data(ageb2010)
 ```
 
 ### setup data
