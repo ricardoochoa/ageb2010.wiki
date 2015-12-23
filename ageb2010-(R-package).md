@@ -41,9 +41,8 @@ As mentioned before, the **ageb2010** package contains two main tables. We will 
 
 ```r
 df <- merge(subset(ageb_spatial, CVE_ZOM == "55"), 
-            ageb_tabular[,c("CVE_ENT", "CVE_MUN", "NOM_ZOM", "CVE_ZOM", 
-                            "NOM_ENT", "NOM_MUN", "CVE_LOC", "CVE_AGEB", 
-                            "VIVPAR_DES", "POB65_MAS", "P_12YMAS", "POBTOT", "TVIVHAB", "area")])
+            ageb_tabular[,c("CVE_ZOM", "CVE_ENT", "CVE_MUN", "CVE_LOC", "CVE_AGEB", 
+                            "POBTOT", "POB65_MAS", "P_12YMAS", "area")])
 ```
 
 ### plot
@@ -83,5 +82,5 @@ Have a look to the code:
   scale_fill_continuous(name="habitants\nper ha")
 ```
 
-Have a look to the results:
+Have a look to the results. Please notice that the three plots were created with less than 20 code lines. 
 [[https://github.com/ricardoochoa/ageb2010/blob/master/img/example03.png|alt=example03]]
