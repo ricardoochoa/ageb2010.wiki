@@ -62,7 +62,7 @@ Now we can plot the data with **ggplot2**. Please remember to order the data aft
 ```
 
 Have a look to the results:
-[[https://github.com/ricardoochoa/ageb2010/blob/master/img/example01.png|alt=example02]]
+[[https://github.com/ricardoochoa/ageb2010/blob/master/img/example02.png|alt=example02]]
 
 ## Metropolitan Area of Mérida: age groups
 The following example is slightly more complicated than the previous ones. We will plot population density (all age groups), infant population density (less than 12 years old) and senior population density (more than 64 years old). Please take a look to the previous examples for package installation, libraries loading and data setup.
@@ -95,4 +95,4 @@ Have a look to the code:
 ```
 
 Have a look to the results:
-[[https://github.com/ricardoochoa/ageb2010/blob/master/img/example01.png|alt=example03]]
+[[https://github.com/ricardoochoa/ageb2010/blob/master/img/example03.png|alt=example03]]
