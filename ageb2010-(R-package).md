@@ -7,7 +7,7 @@ This Wiki includes a couple of examples for the **ageb2010 package**. In the fir
 Install the package with devtools.
 ```r
 devtools::install_github('ricardoochoa/ageb2010')
-load(ageb2010)
+library(ageb2010)
 ```
 Once that the package is installed, just call it. 
 ```r
